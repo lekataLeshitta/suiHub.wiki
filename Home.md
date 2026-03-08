@@ -17,7 +17,7 @@ Personal workspace for this fork of [MystenLabs/sui](https://github.com/MystenLa
 
 ## 🎯 Where I'm at
 
-Just getting started on Sui. Background in automation and testing, been trading SUI for a while, now want to actually build something on it. Still deciding what the project is going to be.
+Dev enthusiast getting into Sui. Been trading SUI for a while, now want to actually build something on it. Still figuring out what the project is going to be — exploring a few directions.
 
 Goal: ship something real, get it used by people, figure out the earning side from there.
 
@@ -60,7 +60,7 @@ git merge upstream/main
 
 ## 🔎 Current project direction
 
-Leaning toward an **AI-assisted Move smart contract auditor** — a tool that scans Move code and flags vulnerabilities, bad patterns, gas issues. Fits my testing background. Sui Foundation has it listed as a wanted project. More notes in [[Project Ideas & Build Notes]].
+Leaning toward an **AI-assisted Move smart contract auditor** — a tool that scans Move code and flags vulnerabilities, bad patterns, gas issues. More notes in [[Project Ideas & Build Notes]].
 
 ---
 
