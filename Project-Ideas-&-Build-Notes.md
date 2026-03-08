@@ -11,7 +11,7 @@ Ideas I'm tracking. Some I'll build, some I'll drop. Notes on what's interesting
 > A tool that scans Move contracts and returns: vulnerabilities, gas issues, code quality score, fix suggestions. Static analysis for Move.
 
 **Why this makes sense:**
-- Testing and code quality is something I already understand deeply
+- Code quality and breaking things to understand them is something I genuinely enjoy
 - Sui Foundation has this on their wanted projects page: https://sui.io/project-ideas
 - Every dev deploying on Sui would have a reason to use it
 - Grant eligible: https://sui.io/programs-funding
