@@ -134,3 +134,90 @@ Month 3:
 ---
 
 *← [[Community & Growth Notes]] | Back to [[Home]]*
+
+---
+
+## 📝 Grant Application Draft — Developer Grant (~$30k)
+
+*Draft text ready to paste into the Sui Foundation application form. Review and personalise before submitting.*
+
+### Project name
+suiHub Move Auditor
+
+### Project overview
+A static analysis tool for Move smart contracts on Sui. It scans `.move` files and flags common vulnerabilities, gas inefficiencies, and code quality issues before deployment. Available as a CLI tool and a web-based interface where developers can paste code and get instant analysis.
+
+### Problem statement
+Move developers on Sui currently have limited options for pre-deployment security checks:
+- The Move Prover requires formal specifications and significant expertise — inaccessible to most developers
+- No simple CLI or web tool exists for catching common issues before deploying to testnet or mainnet
+- Most developers either skip security review or pay for expensive manual audits
+
+The result: avoidable bugs reach mainnet. A lightweight, accessible analysis tool fills this gap.
+
+### Proposed solution
+A two-layer tool:
+
+**Layer 1 — CLI:** Developers run `move-audit ./contracts/` and receive a structured report listing issues by severity (error / warning / info), with line numbers and suggested fixes. No sign-in required, no code sent to a server.
+
+**Layer 2 — Web UI:** A browser-based interface where developers paste Move code and receive instant analysis. Free for core checks; extended ruleset available on a pro tier.
+
+**Technical approach:** TypeScript-based analysis engine using Move source code parsing (initially heuristic/regex, moving to full AST in Phase 2). Node.js CLI wrapper for cross-platform distribution via npm. React + Vite frontend. `@mysten/sui` SDK for any on-chain components.
+
+### Why Sui benefits
+- Security tooling is a clear gap in the Sui developer ecosystem
+- Reduces the risk of vulnerable contracts reaching mainnet — improves the ecosystem's security reputation
+- Lowers the barrier for new Move developers to write safer code
+- Open-source core increases developer confidence in the tool itself
+- Potential to become standard pre-deployment tooling for all Sui projects
+
+### Milestones (3 months)
+
+**Month 1:** Core analysis engine + CLI
+- Complete Move file parser with heuristic analysis
+- Implement top 10 detection rules (security-critical)
+- CLI: `move-audit [file|dir]` with structured output
+- Test against 20+ real Move contracts from Sui examples repo
+- Deliverable: working CLI, published to npm, GitHub repo public
+
+**Month 2:** Web UI + expanded ruleset
+- React + Vite web interface: paste code → get analysis
+- Expand to 20+ detection rules
+- Hosted at a public URL
+- Beta user feedback from Sui Discord community (target: 20+ developers)
+- Deliverable: live web app, 20+ beta users, documented ruleset
+
+**Month 3:** Hardening + community launch
+- Full documentation (rules reference, integration guide)
+- GitHub Action for CI/CD integration
+- Mainnet / production-ready deployment
+- Community launch in Sui Discord #showcase and Sui forums
+- Deliverable: production app, 100+ uses, grant report + public writeup
+
+### Budget breakdown (~$30,000)
+
+| Item | Amount |
+|------|--------|
+| Development — analysis engine + CLI (Month 1) | $9,000 |
+| Development — web UI + API (Month 2) | $8,000 |
+| Development — hardening, docs, CI/CD (Month 3) | $6,000 |
+| Infrastructure (hosting, API costs — 6 months) | $3,600 |
+| Security review of the tool itself | $2,000 |
+| Community / outreach (not paid promotion) | $1,400 |
+| **Total** | **$30,000** |
+
+### Team
+Solo developer. Strong background in TypeScript, Node.js, and software testing/quality assurance. Active Sui user with practical understanding of the ecosystem. Learning Move by building on this fork of MystenLabs/sui.
+
+### Sustainability after the grant
+- Core CLI remains open-source and free
+- Pro tier subscription ($15–29/month) for extended rules, CI/CD integration, PDF reports
+- Potential audit marketplace integration (connect developers with auditors; tool provides the pre-audit report)
+- If the tool gains adoption, community contributions reduce ongoing maintenance cost
+
+### Relevant links
+- GitHub fork: https://github.com/lekataLeshitta/suiHub/tree/dev
+- Project plan: https://github.com/lekataLeshitta/suiHub/blob/dev/_project/PLAN.md
+- Wiki: https://github.com/lekataLeshitta/suiHub/wiki
+
+---
